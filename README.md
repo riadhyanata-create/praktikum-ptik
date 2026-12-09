@@ -20,7 +20,7 @@ untuk mata kuliah PTIK
 
 
 
-\##Riwayat praktikum
+\#Riwayat praktikum
 
 
 
